@@ -1,0 +1,1 @@
+Parses git diff stdin for invoice PDF changes and packfile index entries, formatting a markdown table and exiting gracefully on empty input.

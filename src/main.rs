@@ -9,3 +9,5 @@ fn main() {
         println!("| entry | {} |", line.trim_start_matches("+++ b/"));
     }
 }
+#[allow(dead_code)]
+fn is_flag(s: &str) -> bool { s.starts_with('-') }
